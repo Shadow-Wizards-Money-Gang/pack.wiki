@@ -1,8 +1,10 @@
-# Home 
-1. Classes
-2. Talents
-3. Artifacts
-4. Bestiary
-5. Misc Mechanics
+# Home
+
+## Classes
+## Talents
+## Artifacts
+## Bestiary
+## Progression
+## Misc Mechanics
 
 Will all be covered in the next pages
