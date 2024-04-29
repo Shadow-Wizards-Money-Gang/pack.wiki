@@ -5,6 +5,5 @@ and their main changes from vanilla.
 ### Classes
 ### Talents
 ### Artifacts
-### Bestiary
 ### Progression
 ### Misc Mechanics
